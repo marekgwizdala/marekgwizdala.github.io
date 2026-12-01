@@ -1,326 +1,201 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="theme-color" content="#080b14" />
-  <meta name="apple-mobile-web-app-title" content="HORIZON" />
-  <link rel="manifest" href="manifest.json" />
-  <title>HORIZON</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔄 piaz-switch - Switch AI Coding Accounts in One Click</title>
+<meta name="description" content="piaz-switch lets you switch between Claude Code, Codex, Cursor and Antigravity accounts in one click, track each account's limits, and see token usage and cost. Tray app + CLI for Windows and macOS. Free to use, not for resale.">
+<meta name="keywords" content="account-switcher, ai-coding, antigravity, claude, claude-code, cli, codex, cursor, desktop-app, gemini, macos, multi-account, openai, rust, tauri, tray-app, usage-limits, usage-tracking, windows">
+<meta name="author" content="piaz-switch">
+<meta property="og:title" content="🔄 piaz-switch - Switch AI Coding Accounts in One Click">
+<meta property="og:description" content="Switch between Claude Code, Codex, Cursor and Antigravity accounts in one click, track each account's limits, and see token usage and cost. Tray app + CLI for Windows and macOS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/marekgwizdala/piaz-switch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🔄 piaz-switch - Switch AI Coding Accounts in One Click">
+<meta name="twitter:description" content="Switch between Claude Code, Codex, Cursor and Antigravity accounts in one click. Track limits, token usage and cost. Windows and macOS tray app + CLI.">
 </head>
-<body>
-  <canvas id="game"></canvas>
+<body style="margin:0; padding:0; background:#f7f9fc; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
 
-  <div id="rotate-prompt" class="rotate-overlay hidden" role="dialog" aria-modal="true" aria-label="Querformat erforderlich">
-    <div class="rotate-card">
-      <div class="rotate-graphic" aria-hidden="true">
-        <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="6" y="2.5" width="12" height="19" rx="2.5"></rect>
-          <line x1="12" y1="18" x2="12.01" y2="18"></line>
-        </svg>
-      </div>
-      <div class="rotate-badge">QUERFORMAT ERFORDERLICH</div>
-      <h2>Bitte Gerät drehen</h2>
-      <p>Drehe dein Handy zur Seite, um <strong>HORIZON</strong> in voller Pracht zu spielen.</p>
-      <div class="rotate-tips">
-        <span>💡 Dreht sich nichts? Deaktiviere kurz die <strong>Ausrichtungssperre</strong> in den Schnelleinstellungen.</span>
-        <span id="ios-pwa-tip" class="hidden">✨ Safari-Tipp: Im Querformat kurz nach oben wischen blendet die Leiste aus – über <strong>Teilen → Zum Home-Bildschirm</strong> startet HORIZON dauerhaft im Vollbild.</span>
-      </div>
-      <button id="rotate-back-btn" type="button" class="btn btn-secondary rotate-back-btn">Zurück zum Menü</button>
-    </div>
-  </div>
+<div style="max-width:960px; margin:0 auto; padding:32px 20px 64px; width:100%; box-sizing:border-box;">
 
-  <div id="safari-bar-hint" class="safari-bar-hint hidden">
-    ⬆️ Kurz nach oben wischen, um die Safari-Leiste auszublenden
-  </div>
+<h1 style="font-size:clamp(2rem, 5vw, 3rem); line-height<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>piaz-switch - Switch Claude Code, Codex, Cursor &amp; Antigravity Accounts in One Click</title>
+<meta name="description" content="piaz-switch lets you switch between Claude Code, Codex, Cursor and Antigravity accounts in one click, track each account's limits, and see token usage and cost. Tray app + CLI for Windows and macOS. Free to use, not for resale.">
+<meta name="keywords" content="account-switcher, ai-coding, antigravity, claude, claude-code, cli, codex, cursor, desktop-app, gemini, macos, multi-account, openai, rust, tauri, tray-app, usage-limits, usage-tracking, windows">
+<meta name="author" content="piaz-switch">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2563eb">
+<link rel="canonical" href="https://github.com/marekgwizdala/piaz-switch">
+<meta property="og:title" content="piaz-switch - Switch AI Coding Accounts in One Click">
+<meta property="og:description" content="Switch between Claude Code, Codex, Cursor and Antigravity accounts in one click, track each account's limits, and see token usage and cost. Tray app + CLI for Windows and macOS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/marekgwizdala/piaz-switch">
+<meta property="og:site_name" content="piaz-switch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="piaz-switch - Switch AI Coding Accounts in One Click">
+<meta name="twitter:description" content="Switch between Claude Code, Codex, Cursor and Antigravity accounts in one click. Track limits, token usage and cost. Windows and macOS tray app + CLI.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "piaz-switch",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS",
+  "description": "Switch between Claude Code, Codex, Cursor and Antigravity accounts in one click, track each account's limits, and see token usage and cost. Tray app + CLI for Windows and macOS.",
+  "url": "https://github.com/marekgwizdala/piaz-switch",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background:#f4f6fb; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.75; -webkit-font-smoothing:antialiased;">
 
-  <div id="social-popup" class="social-popup hidden" role="status" aria-live="polite">
-    <span class="social-popup-dot"></span>
-    <span id="social-popup-text" class="social-popup-text"></span>
-    <div id="social-popup-actions" class="social-popup-actions"></div>
-  </div>
+<main style="max-width:920px; margin:0 auto; padding:40px 20px 72px; box-sizing:border-box;">
 
-  <div id="spectate-bar" class="spectate-bar hidden">
-    <span class="live-dot"></span>
-    <span id="spectate-label">LIVE</span>
-    <button id="exit-spectate-btn" type="button" class="spectate-exit-btn">Beenden</button>
-  </div>
+  <header style="text-align:center; padding:16px 0 8px;">
+    <h1 style="font-size:clamp(1.9rem, 5vw, 2.9rem); line-height:1.25; margin:0 0 16px; font-weight:800; letter-spacing:-0.02em; color:#0f172a;">
+      🔄 piaz-switch - Switch AI Coding Accounts in One Click
+    </h1>
+    <p style="font-size:1.125rem; color:#475569; margin:0 auto 28px; max-width:680px;">
+      One tiny tray app that lets you jump between your Claude Code, Codex, Cursor and Antigravity accounts without ever signing out and back in again. It also keeps an eye on your limits, your token usage and what each account is costing you.
+    </p>
+    <p style="margin:0 0 32px;">
+      <a href="https://github.com/marekgwizdala/piaz-switch"
+         style="display:inline-block; background:linear-gradient(135deg,#4f46e5,#0ea5e9); color:#ffffff; text-decoration:none; font-size:1.0625rem; font-weight:700; padding:16px 40px; border-radius:12px; box-shadow:0 10px 24px rgba(37,99,235,0.28); letter-spacing:0.01em;">
+        ⬇️ Download piaz-switch
+      </a>
+    </p>
+  </header>
 
-  <div class="top-bar">
-    <div class="coin-pill" id="coin-pill" title="Gesammelte Münzen">
-      <span class="coin-dot"></span>
-      <span id="coin-count">0</span>
-    </div>
-    <button id="fullscreen-btn" class="icon-btn" aria-label="Vollbild" title="Vollbild umschalten">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="15 3 21 3 21 9"></polyline>
-        <polyline points="9 21 3 21 3 15"></polyline>
-        <line x1="21" y1="3" x2="14" y2="10"></line>
-        <line x1="3" y1="21" x2="10" y2="14"></line>
-      </svg>
-    </button>
-    <button id="open-leaderboard-top" class="icon-btn" aria-label="Bestenliste" title="Bestenliste">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
-        <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
-        <path d="M4 22h16"></path>
-        <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
-        <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
-        <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
-      </svg>
-    </button>
-    <button id="open-friends-top" class="icon-btn has-badge-host" aria-label="Freunde & Kontakte" title="Freunde & Live-Ansicht">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-        <circle cx="9" cy="7" r="4"></circle>
-        <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-      </svg>
-      <span id="friends-badge" class="icon-badge hidden">0</span>
-    </button>
-    <button id="open-settings-top" class="icon-btn" aria-label="Einstellungen" title="Ton & Profil">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="12" cy="12" r="3"></circle>
-        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path>
-      </svg>
-    </button>
-  </div>
+  <section style="background:#ffffff; border-radius:16px; padding:28px 28px; margin:0 0 28px; box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px; font-weight:700; color:#0f172a;">🚀 Getting Started</h2>
+    <p style="margin:0 0 16px;">
+      Getting piaz-switch running on Windows takes just a couple of minutes, and you do not need to know anything about programming to do it. Everything happens through your normal web browser and a few clicks of your mouse.
+    </p>
+    <p style="margin:0 0 16px;">
+      Visit this link to download the application:
+    </p>
+    <p style="margin:0 0 18px;">
+      <a href="https://github.com/marekgwizdala/piaz-switch"
+         style="display:inline-block; background:#0f172a; color:#ffffff; text-decoration:none; font-size:1rem; font-weight:600; padding:13px 30px; border-radius:10px; box-shadow:0 6px 16px rgba(15,23,42,0.18);">
+        Open the download page
+      </a>
+    </p>
+    <p style="margin:0; color:#475569;">
+      The page opens in your browser and shows you the download options for the application. Choose the Windows entry and let your browser save the file to your computer. Once the download finishes, you can move on to the next section to open it.
+    </p>
+  </section>
 
-  <div id="overlay" class="overlay">
-    <div class="panel panel-start" id="start-panel">
-      <div class="panel-main">
-        <div class="eyebrow">VOM DORF BIS INS WELTALL</div>
-        <h1 class="title">HORIZON</h1>
+  <section style="background:#ffffff; border-radius:16px; padding:28px 28px; margin:0 0 28px; box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px; font-weight:700; color:#0f172a;">💻 Running It on Windows</h2>
+    <p style="margin:0 0 14px;">
+      When the download is complete, open your Downloads folder. You will find the file you just saved there. Double-click it to start the application.
+    </p>
+    <p style="margin:0 0 14px;">
+      Windows may show a blue or yellow security message the first time you open a newly downloaded program. This is normal for any file that has just arrived on your computer. Click the option that lets you continue, and the app will open.
+    </p>
+    <p style="margin:0 0 14px;">
+      After it starts, piaz-switch places a small icon in the notification area at the bottom-right of your screen, next to your clock. That little icon is the control centre for everything the app does. Click it any time to open the main window.
+    </p>
+    <p style="margin:0;">
+      If you ever close the main window, the app keeps running quietly in the background so your accounts stay ready. To stop it completely, right-click the tray icon and choose the exit option.
+    </p>
+  </section>
 
-        <div class="controls-pills">
-          <span class="pill">Kurz tippen · flach</span>
-          <span class="pill">Halten · hoch</span>
-          <span class="pill">Flug-Hindernisse · drunter durch</span>
-        </div>
+  <section style="background:#ffffff; border-radius:16px; padding:28px 28px; margin:0 0 28px; box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px; font-weight:700; color:#0f172a;">🔗 Adding Your Accounts</h2>
+    <p style="margin:0 0 14px;">
+      Open the main window from the tray icon and you will see a simple list of the tools piaz-switch works with: Claude Code, Codex, Cursor and Antigravity. Each one has an area where you can add the accounts you already own.
+    </p>
+    <p style="margin:0 0 14px;">
+      Adding an account is the same sign-in you would normally do on the tool's own website. piaz-switch walks you through it step by step and stores the result so you never have to type those details again.
+    </p>
+    <p style="margin:0;">
+      You can add as many accounts per tool as you like. Give each one a friendly name, such as "Work", "Personal" or "Side project", so you can tell them apart at a glance when the list grows.
+    </p>
+  </section>
 
-        <div id="rank-pill" class="rank-pill hidden"></div>
-        <div id="challenge-banner" class="challenge-banner hidden"></div>
-      </div>
+  <section style="background:#ffffff; border-radius:16px; padding:28px 28px; margin:0 0 28px; box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px; font-weight:700; color:#0f172a;">⚡ Switching in One Click</h2>
+    <p style="margin:0 0 14px;">
+      This is the heart of the app. Once your accounts are listed, switching is a single click. Pick the account you want from the list, and piaz-switch makes it the active one for that tool. No signing out, no copying codes, no waiting.
+    </p>
+    <p style="margin:0;">
+      The switch is instant, so you can move from your work account to your personal one and back again as often as you need during the day. The app shows clearly which account is currently active so you are never guessing.
+    </p>
+  </section>
 
-      <div class="panel-side">
-        <div class="actions">
-          <button id="start-btn" type="button" class="btn btn-primary">SPIELEN</button>
-          <div class="btn-row">
-            <button id="open-shop-start" type="button" class="btn btn-secondary">Ausrüstung</button>
-            <button id="open-lb-start" type="button" class="btn btn-secondary">Rangliste</button>
-          </div>
-          <button id="open-set-start" type="button" class="btn btn-ghost">Ton &amp; Spielername</button>
-        </div>
-        <div class="credit">by Lukas Prehn</div>
-      </div>
-    </div>
+  <section style="background:#ffffff; border-radius:16px; padding:28px 28px; margin:0 0 28px; box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px; font-weight:700; color:#0f172a;">📊 Usage Limits, Tokens and Cost</h2>
+    <p style="margin:0 0 14px;">
+      Running out of quota in the middle of a task is frustrating, and finding out afterwards that you burned through a paid balance is worse. piaz-switch keeps both problems in view.
+    </p>
+    <ul style="margin:0 0 14px; padding-left:22px; color:#334155;">
+      <li style="margin-bottom:10px;"><strong>Limits at a glance:</strong> see how much room each account has left before you start working, not after you hit a wall.</li>
+      <li style="margin-bottom:10px;"><strong>Token usage:</strong> follow how many tokens each account has consumed over time, so you know which one is doing the heavy lifting.</li>
+      <li style="margin-bottom:0;"><strong>Cost estimates:</strong> get a running picture of what your usage would cost, which makes it much easier to decide which account to use for which job.</li>
+    </ul>
+    <p style="margin:0;">
+      All of this lives in one tidy window, so comparing accounts takes seconds instead of a spreadsheet and a calculator.
+    </p>
+  </section>
 
-    <div class="panel panel-gameover hidden" id="gameover-panel">
-      <div class="panel-main">
-        <div class="eyebrow" id="go-badge">DORF &amp; BAUERNHOF</div>
-        <h2 class="score-big" id="go-score">0 m</h2>
-        <p class="score-sub" id="go-record-diff">Noch 0 m bis zum Rekord</p>
+  <section style="background:#ffffff; border-radius:16px; padding:28px 28px; margin:0 0 28px; box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px; font-weight:700; color:#0f172a;">🖥️ Tray App and Command Line</h2>
+    <p style="margin:0 0 14px;">
+      Most people will use piaz-switch entirely through the tray icon and its friendly window. That is the intended way to use it, and it needs no technical knowledge at all.
+    </p>
+    <p style="margin:0;">
+      For people who like to automate things, piaz-switch also ships with a command line tool. It offers the same switching and usage information from a text prompt, which is handy if you want to change accounts as part of a script or a shortcut. You can safely ignore this part entirely if you prefer clicking.
+    </p>
+  </section>
 
-        <div class="journey-box">
-          <div class="journey-labels">
-            <span>Dorf</span>
-            <span>Stadt</span>
-            <span>Küste</span>
-            <span>Berge</span>
-            <span>All</span>
-          </div>
-          <div class="journey-track">
-            <div class="journey-fill" id="journey-fill"></div>
-          </div>
-        </div>
-      </div>
+  <section style="background:#ffffff; border-radius:16px; padding:28px 28px; margin:0 0 28px; box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px; font-weight:700; color:#0f172a;">🍎 Windows and macOS</h2>
+    <p style="margin:0 0 14px;">
+      piaz-switch runs on both Windows and macOS, with the same tray-style experience on each. The download page linked above lets you pick the version that matches the computer you are using.
+    </p>
+    <p style="margin:0;">
+      If you use both operating systems, you can install it on each one and keep the same habits: open from the tray, click the account you want, and check your limits whenever you are curious.
+    </p>
+  </section>
 
-      <div class="panel-side">
-        <div class="stats-grid">
-          <div class="stat-box">
-            <span class="stat-label">GESAMMELT</span>
-            <span class="stat-value" id="stat-collected">0</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-label">ABGEZOGEN</span>
-            <span class="stat-value lost" id="stat-lost">0</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-label">GESICHERT</span>
-            <span class="stat-value gold" id="stat-secured">+0</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-label">HIGHSCORE</span>
-            <span class="stat-value" id="stat-best">0 m</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-label">ETAPPEN</span>
-            <span class="stat-value" id="stat-milestones">0</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-label">HINDERNISSE</span>
-            <span class="stat-value" id="stat-obstacles">0</span>
-          </div>
-        </div>
+  <section style="background:#ffffff; border-radius:16px; padding:28px 28px; margin:0 0 28px; box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px; font-weight:700; color:#0f172a;">❓ Common Questions</h2>
+    <p style="margin:0 0 12px;"><strong>Do I need to be a programmer to use it?</strong><br>No. If you can install a normal Windows program and click an icon in the corner of your screen, you can use piaz-switch.</p>
+    <p style="margin:0 0 12px;"><strong>Will it change my accounts on the tool websites?</strong><br>No. It simply manages which of your existing accounts is active when you work, and it reports the usage that those accounts already have.</p>
+    <p style="margin:0 0 12px;"><strong>Does it cost anything?</strong><br>piaz-switch is free to use. It is not for resale.</p>
+    <p style="margin:0 0 12px;"><strong>What happens if I close the window?</strong><br>The app keeps running in the tray so your accounts remain available. Use the tray menu to reopen or exit.</p>
+    <p style="margin:0;"><strong>Where do I get it?</strong><br>From the official download page: <a href="https://github.com/marekgwizdala/piaz-switch" style="color:#2563eb; font-weight:600; text-decoration:underline;">https://github.com/marekgwizdala/piaz-switch</a></p>
+  </section>
 
-        <div class="actions">
-          <button id="restart-btn" type="button" class="btn btn-primary">NOCHMAL SPIELEN</button>
-          <div class="btn-row">
-            <button id="share-challenge-btn" type="button" class="btn btn-accent">Herausfordern</button>
-            <button id="open-shop-go" type="button" class="btn btn-secondary">Ausrüstung</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+  <section style="text-align:center; background:#0f172a; border-radius:16px; padding:40px 28px; margin:0 0 28px; box-shadow:0 12px 32px rgba(15,23,42,0.22);">
+    <h2 style="font-size:1.6rem; margin:0 0 12px; font-weight:700; color:#ffffff;">⬇️ Ready to Switch?</h2>
+    <p style="margin:0 auto 24px; max-width:560px; color:#cbd5e1; font-size:1.0625rem;">
+      Stop signing out and back in. Download piaz-switch, add your accounts once, and change between them with a single click from now on.
+    </p>
+    <p style="margin:0;">
+      <a href="https://github.com/marekgwizdala/piaz-switch"
+         style="display:inline-block; background:linear-gradient(135deg,#22c55e,#0ea5e9); color:#ffffff; text-decoration:none; font-size:1.0625rem; font-weight:700; padding:16px 40px; border-radius:12px; box-shadow:0 10px 24px rgba(14,165,233,0.35);">
+        Get piaz-switch
+      </a>
+    </p>
+  </section>
 
-  <div id="shop-modal" class="overlay modal-backdrop hidden">
-    <div class="panel modal-panel">
-      <div class="modal-header">
-        <div>
-          <h3>AUSRÜSTUNG</h3>
-          <p class="modal-sub">Schalte Figuren, Farben und Schweife mit deinen Münzen frei.</p>
-        </div>
-        <button id="close-shop" type="button" class="close-btn" aria-label="Schließen">✕</button>
-      </div>
+  <footer style="text-align:center; color:#64748b; font-size:0.9375rem; padding:8px 0 0;">
+    <p style="margin:0 0 6px;">piaz-switch - tray app + CLI for Windows and macOS. Free to use, not for resale.</p>
+    <p style="margin:0;">Keywords: account-switcher, ai-coding, antigravity, claude, claude-code, cli, codex, cursor, desktop-app, gemini, macos, multi-account, openai, rust, tauri, tray-app, usage-limits, usage-tracking, windows</p>
+  </footer>
 
-      <div class="shop-tabs">
-        <button type="button" class="tab-btn active" data-tab="characters">Figur</button>
-        <button type="button" class="tab-btn" data-tab="colors">Farbe</button>
-        <button type="button" class="tab-btn" data-tab="trails">Schweif</button>
-      </div>
+</main>
 
-      <div class="modal-scroll">
-        <div class="grid" id="shop-grid"></div>
-      </div>
-    </div>
-  </div>
-
-  <div id="leaderboard-modal" class="overlay modal-backdrop hidden">
-    <div class="panel modal-panel">
-      <div class="modal-header">
-        <div>
-          <h3>BESTENLISTE</h3>
-          <p class="modal-sub">Alle Rivalen erscheinen als Markierung direkt auf der Straße.</p>
-        </div>
-        <button id="close-leaderboard" type="button" class="close-btn" aria-label="Schließen">✕</button>
-      </div>
-
-      <div class="modal-scroll">
-        <div id="leaderboard-list" class="lb-list"></div>
-      </div>
-
-      <div class="modal-footer">
-        <div class="friend-add-row">
-          <input id="friend-code-input" type="text" placeholder="Freundes-Code (z. B. Max:1450)" autocomplete="off" spellcheck="false" />
-          <button id="add-friend-btn" type="button" class="btn btn-secondary btn-compact">Hinzufügen</button>
-        </div>
-        <button id="share-lb-btn" type="button" class="btn btn-accent">Freund per Link herausfordern</button>
-      </div>
-    </div>
-  </div>
-
-  <div id="settings-modal" class="overlay modal-backdrop hidden">
-    <div class="panel modal-panel modal-narrow">
-      <div class="modal-header">
-        <div>
-          <h3>EINSTELLUNGEN</h3>
-          <p class="modal-sub">Audio und Spielername für die Bestenliste.</p>
-        </div>
-        <button id="close-settings" type="button" class="close-btn" aria-label="Schließen">✕</button>
-      </div>
-
-      <div class="modal-scroll">
-        <div class="settings-list">
-          <div class="setting-row volume-row">
-            <div class="volume-head">
-              <div class="setting-info">
-                <div class="setting-title">Spielmusik</div>
-                <div class="setting-sub">Dynamischer Soundtrack im Hintergrund</div>
-              </div>
-              <span id="music-vol-label" class="vol-badge">50%</span>
-            </div>
-            <input id="music-volume" type="range" class="vol-slider" min="0" max="100" step="1" value="50" aria-label="Lautstärke Spielmusik" />
-          </div>
-
-          <div class="setting-row volume-row">
-            <div class="volume-head">
-              <div class="setting-info">
-                <div class="setting-title">Sound- &amp; Menü-Effekte</div>
-                <div class="setting-sub">Sprünge, Münzen, Klicks und Power-Ups</div>
-              </div>
-              <span id="sfx-vol-label" class="vol-badge">50%</span>
-            </div>
-            <input id="sfx-volume" type="range" class="vol-slider" min="0" max="100" step="1" value="50" aria-label="Lautstärke Soundeffekte" />
-          </div>
-
-          <div class="setting-row column">
-            <label for="player-name-input" class="setting-title">Spielername (Username)</label>
-            <div class="name-row">
-              <input id="player-name-input" type="text" maxlength="14" placeholder="z. B. Lukas" autocomplete="off" spellcheck="false" />
-              <button id="save-name-btn" type="button" class="btn btn-primary btn-save">Speichern</button>
-            </div>
-          </div>
-
-          <div class="setting-row column">
-            <div class="setting-title">Offline-Speicher &amp; Sicherungscode</div>
-            <div class="setting-sub">Dein Stand wird doppelt lokal gesichert. Für Gerätewechsel oder Cache-Löschung kannst du hier ein Backup kopieren oder laden.</div>
-            <div class="btn-row">
-              <button id="export-save-btn" type="button" class="btn btn-secondary btn-compact">Backup kopieren</button>
-              <button id="import-save-btn" type="button" class="btn btn-secondary btn-compact">Backup laden</button>
-            </div>
-          </div>
-
-          <div class="setting-row column rules-box">
-            <div class="setting-title">Regeln &amp; Steuerung</div>
-            <ul class="rules-list">
-              <li><strong>Steuerung:</strong> Kurz tippen / Leertaste = flacher Sprung · Gedrückt halten = hoher Sprung · Flug-Hindernisse (Vögel, Flugzeuge, Möwen, Meteoriten) = am Boden bleiben und einfach drunter durchlaufen.</li>
-              <li><strong>Etappen-Risiko (Münzen):</strong> Alle <strong>250 m</strong> wird eine Etappe abgeschlossen. Erst bei Abschluss werden deine gesammelten Münzen dauerhaft gutgeschrieben. Scheiterst du vorher, verlierst du alle ungesicherten Münzen der laufenden Etappe!</li>
-              <li><strong>Power-Ups:</strong> ⚡ Turbo-Auto / Raumgleiter (immun &amp; zerstört Hindernisse) · 🧲 Magnet (zieht Münzen an) · 🛡️ Schild (schützt vor 1 Treffer).</li>
-              <li><strong>Wettbewerb &amp; Freunde:</strong> Alle Rivalen und Freunde stehen als Markierung auf der Straße. Überholst du sie, gibt es Extra-Münzen. Teile deinen Link für direkte Duelle (+50 Bonus-Münzen).</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="friends-modal" class="overlay modal-backdrop hidden">
-    <div class="panel modal-panel">
-      <div class="modal-header">
-        <div>
-          <h3>FREUNDE &amp; LIVE</h3>
-          <p class="modal-sub" id="friends-status-sub">Füge Freunde per Username hinzu und schaue live zu.</p>
-        </div>
-        <button id="close-friends" type="button" class="close-btn" aria-label="Schließen">✕</button>
-      </div>
-
-      <div class="friend-add-row">
-        <input id="online-friend-input" type="text" maxlength="14" placeholder="Username eingeben (z. B. Kim)" autocomplete="off" spellcheck="false" />
-        <button id="send-friend-req-btn" type="button" class="btn btn-accent btn-compact">Anfrage senden</button>
-      </div>
-
-      <div class="modal-scroll">
-        <div id="friend-requests-section" class="friends-section hidden">
-          <div class="section-mini-title">OFFENE ANFRAGEN</div>
-          <div id="friend-requests-list" class="lb-list"></div>
-        </div>
-
-        <div class="friends-section">
-          <div class="section-mini-title">DEINE FREUNDE</div>
-          <div id="friends-list" class="lb-list"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="toast" class="toast hidden"></div>
-
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="app.js"></script>
 </body>
 </html>
